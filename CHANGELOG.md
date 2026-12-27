@@ -6,11 +6,11 @@
    - Right click on the right of the search bar for easy search engine switching (#975)
    - New `$engine` placeholder variable can now be set
     - Submitting a search with "Open in new tab" enabled now clears the search bar (#984)
-- New [custom date format](https://bonjourr.fr/docs/widgets/time-and-date/#custom-dates) field with variables
+- New [custom date format](https://tabify.fr/docs/widgets/time-and-date/#custom-dates) field with variables
 - Support for [prefers-reduced-motion](https://css-tricks.com/almanac/rules/m/media/prefers-reduced-motion/)
-- New `mouseWheelOnGroups` [advanced setting](https://bonjourr.fr/docs/customisation/hidden-features/#advanced-settings) to disable mouse wheel on link group selection
+- New `mouseWheelOnGroups` [advanced setting](https://tabify.fr/docs/customisation/hidden-features/#advanced-settings) to disable mouse wheel on link group selection
 - New "late evening" custom greeting slot (from 11PM to 2:59AM)
-- New `mouseWheelOnGroups` [advanced setting](https://bonjourr.fr/docs/customisation/hidden-features/#advanced-settings) to disable mouse wheel on link group selection
+- New `mouseWheelOnGroups` [advanced setting](https://tabify.fr/docs/customisation/hidden-features/#advanced-settings) to disable mouse wheel on link group selection
 - Opening a quick link with `alt + number` now has visual feedback
 - Import a settings file with the `cmd/ctrl + shift + option + i` keybind 
 
@@ -91,7 +91,7 @@
   - You can now add line breaks to quotes using `\n`
   - Better context menu icons consistency
   - Performance improvements (thanks @Nachtfrische! #825)
-  - New CSS variables & possibilities! ([documented here](https://bonjourr.fr/docs/customisation/styles/#colors-and-icons))
+  - New CSS variables & possibilities! ([documented here](https://tabify.fr/docs/customisation/styles/#colors-and-icons))
   - New settings footer design
   - Emoji as favicon is back on Edge (#700)
 - Bug fixes:
@@ -99,7 +99,7 @@
   - Fixed digital clock jittering when seconds are enabled (thanks @trmdi! #815)
   - Period at the end of weather description is more reliable
   - Fixed invisble focus when tabbing to a range input
-  - Fixed Bonjourr crashing when opening folders with keyboard
+  - Fixed Tabify crashing when opening folders with keyboard
   - Fixed broken background URLs features after importing a JSON file that had them enabled
   - Context menu now triggers on the edges of large windows
   - Fixed date missing capitalisation in some languages
@@ -157,7 +157,7 @@
 	-	URLs option: import background images from a distant server
 	-	Videos can now have sound (muted by default)
 -	Refreshed look for the settings!
-- 	Custom greetings! Define how Bonjourr greets you from the morning to the night
+- 	Custom greetings! Define how Tabify greets you from the morning to the night
 - 	Choose the AM/PM position when 12-Hour Time is enabled (thank you @ShrekCoding21!!)
 - 	Toggle between link groups with your mouse wheel
 - 	Things have been moved around or renamed for clarity:
@@ -461,11 +461,11 @@ $~~~~~~~~~~~$
     -   #130 Folders !
     -   Create pages to organize even more your links
     -   Select multiple by long pressing on links
-    -   Automatically add bookmarked pages to Bonjourr
+    -   Automatically add bookmarked pages to Tabify
     -   New "inline" style like the bookmark bar
 -   Privacy:
     -   Custom font now use Fontsource instead of Google services
-    -   Icons are now served by Bonjourr’s API instead of pinging every websites
+    -   Icons are now served by Tabify’s API instead of pinging every websites
 -   Changes:
     -   #270 Added Chinese date format
     -   Simpler way to add custom quotes
@@ -511,7 +511,7 @@ $~~~~~~~~~~~$
 ## 1.18.1
 
 -   Changes:
-    -   Migrated all API providers to a [homemade API](https://github.com/victrme/bonjourr-apis)
+    -   Migrated all API providers to a [homemade API](https://github.com/victrme/tabify-apis)
     -   Removed geolocation permission for extensions
     -   Added "approximate" weather location as the default option
     -   Improved "imperial units" option
@@ -563,7 +563,7 @@ $~~~~~~~~~~~$
 
 -   Added warning status icon on custom search provider input
 -   Added search suggestions API key to avoid being rate limited
--   Fixed Bonjourr failing on Firefox 93 and older
+-   Fixed Tabify failing on Firefox 93 and older
 -   Re-Inverted "At night" dark mode option (oops)
 
 ## 1.17.2
@@ -761,7 +761,7 @@ $~~~~~~~~~~~$
 -   Added feature: Notes !
     -   Compatible with basic markdown
     -   Check tick boxes on the fly
-    -   With keyboard shortcuts, see [more in docs](https://bonjourr.fr)
+    -   With keyboard shortcuts, see [more in docs](https://tabify.fr)
 -   Reworked features:
     -   Settings import, export and reset
     -   Quick links rearrange
@@ -775,7 +775,7 @@ $~~~~~~~~~~~$
 -   Updated polish & turkish translations, thanks Jakub Mikuło and @lazjedi !
 -   Improved bookmark import styling & unified dark mode colors
 -   Slightly better startup performances on slow computers & mobile
--   Lots of background work to convert Bonjourr to typescript
+-   Lots of background work to convert Tabify to typescript
 -   Improved extension security
 
 $~~~~~~~~~~~$
@@ -937,7 +937,7 @@ $~~~~~~~~~~~$
 
 ## 1.9.2
 
--   Bonjourr now supports any image types
+-   Tabify now supports any image types
 -   Fixed review redirection
 -   Added animations
 -   Added translations
@@ -945,7 +945,7 @@ $~~~~~~~~~~~$
 ## 1.9.1
 
 -   Added all previously hidden features !
--   Bonjourr greetings
+-   Tabify greetings
 -   Hide interface elements
 -   Analog clock
 -   display seconds

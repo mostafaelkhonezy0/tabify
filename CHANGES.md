@@ -1,6 +1,6 @@
-# Tabify changes to Bonjourr
+# Tabify changes to Tabify
 
-Tabify is a modified version of [Bonjourr](https://github.com/victrme/Bonjourr)
+Tabify is a modified version of [Tabify](https://github.com/victrme/Tabify)
 by Victor Azevedo and Tahoe Beetschen, released under the GNU General Public
 License version 3. The original license text is in `LICENSE.md` and is not
 modified. This file records what Tabify changed, as GPL-3.0 section 5(a) asks.
@@ -20,7 +20,7 @@ modified. This file records what Tabify changed, as GPL-3.0 section 5(a) asks.
   faces, palette, no-shadow rule, layout, folder tabs, prayer line).
 - `src/styles/style.css`: imports the new `tabify.css` last.
 - `src/assets/fonts/`: added Thmanyah Sans (five weights, WOFF2). The font is
-  not part of Bonjourr and is not GPL; see the note below.
+  not part of Tabify and is not GPL; see the note below.
 - `src/scripts/defaults.ts`: Arabic first, dark identity, no text shadow, no
   backgrounds (flat colour), weather and greetings off, supporters off.
 - `src/scripts/utils/translations.ts`: sets `dir` on the document from the
@@ -30,8 +30,8 @@ modified. This file records what Tabify changed, as GPL-3.0 section 5(a) asks.
 - `src/scripts/features/prayer/`: new. Prayer times computed on the device
   (Egyptian General Authority of Survey angles), next prayer and countdown.
 - `src/scripts/features/links/helpers.ts`: site icons come from Chrome's own
-  favicon cache (`_favicon`) instead of the Bonjourr server, with a letter tile
-  fallback. Removed the Bonjourr favicon proxy calls.
+  favicon cache (`_favicon`) instead of the Tabify server, with a letter tile
+  fallback. Removed the Tabify favicon proxy calls.
 - `src/scripts/features/links/index.ts`: same favicon change on the error path.
 - `src/scripts/tabify/seed.ts`: new. First-run folders and links.
 - `src/scripts/index.ts`: wires the prayer widget and the first-run seed.
@@ -48,7 +48,7 @@ published on a store or distributed publicly. See `THMANYAH-FONT-NOTICE.md`.
 ### 2026-12-27 (same session, after the owner's decision)
 
 - Reverted the Tabify palette, layout, folder-tab order, link-tile and switch
-  styling. Bonjourr's own identity (colours, layout, components) is used as is.
+  styling. Tabify's own identity (colours, layout, components) is used as is.
   `src/styles/tabify.css` now carries only the font faces, the font family and
   the prayer line.
 - `src/scripts/defaults.ts`: dark mode and the greeting/weather block back to
@@ -58,5 +58,5 @@ published on a store or distributed publicly. See `THMANYAH-FONT-NOTICE.md`.
   "مظهر العلامة التبويبية" to "مظهر التبويب").
 - What remains changed: the name and icons, Thmanyah Sans, Arabic RTL, the
   Hijri line, the prayer widget, Chrome's favicon source, backgrounds set to a
-  flat colour, first-run folders, and Bonjourr's own promo/announcement and
+  flat colour, first-run folders, and Tabify's own promo/announcement and
   supporters notice turned off.

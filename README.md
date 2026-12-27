@@ -36,4 +36,4 @@ The version comes from the `VERSION` file and drives the manifest and the in-app
 
 ### License
 
-GPL-3.0 — see `LICENSE.md`. Tabify is a fork of [Bonjourr](https://github.com/victrme/Bonjourr) by Victor Azevedo and Tahoe Beetschen, and keeps the same licence. Bundled notices: `THMANYAH-FONT-NOTICE.md` (Thmanyah Sans) and `HUGEICONS-NOTICE.md` (Hugeicons free set, MIT).
+GPL-3.0 — see `LICENSE.md`. Bundled notices: `THMANYAH-FONT-NOTICE.md` (Thmanyah Sans), `HUGEICONS-NOTICE.md` (Hugeicons free set, MIT) and `NOTICE-BACKGROUNDS.md` (background photos, each with its own licence).

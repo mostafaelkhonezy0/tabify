@@ -1,4 +1,4 @@
-Bonjourr, Momentum və Tabliss kimi genişlənmələrə müasir bir alternativdir — iOS-dan ilhamlanmış dizaynı güclü fərdiləşdirmə alətləri ilə birləşdirərək həqiqətən açmaqdan zövq alacağınız sakit və funksional yeni bir səkməni yaradır.
+Tabify, Momentum və Tabliss kimi genişlənmələrə müasir bir alternativdir — iOS-dan ilhamlanmış dizaynı güclü fərdiləşdirmə alətləri ilə birləşdirərək həqiqətən açmaqdan zövq alacağınız sakit və funksional yeni bir səkməni yaradır.
 
 🏆 2023-cü ildə Google Chrome-un sevimlilərə daxil edildi
 
@@ -24,9 +24,9 @@ Bonjourr, Momentum və Tabliss kimi genişlənmələrə müasir bir alternativdi
 - 43 dildə mövcuddur
 
 🔒 Gizlilik hər şeydən önce
-Bonjourr heç bir məlumat toplamır, hesab tələb etmir və yalnız lazımi icazələr istəyir. Arxa planlar insanlar tərəfindən yaradılır və generativ süni intellektdən istifadə etmir. Tamamilə açıq mənbəli və şəffafdır.
+Tabify heç bir məlumat toplamır, hesab tələb etmir və yalnız lazımi icazələr istəyir. Arxa planlar insanlar tərəfindən yaradılır və generativ süni intellektdən istifadə etmir. Tamamilə açıq mənbəli və şəffafdır.
 
 👨‍💻 Müstəqil hazırlanmışdır
-Bonjourr dizayna, gizliliyə və yaxşı işə həqiqətən əhəmiyyət verən iki müstəqil tərtibatçı tərəfindən yaradılır — yol xəritəsi reklamçılar və ya investorlar tərəfindən müəyyən edilən bir şirkət deyil.
+Tabify dizayna, gizliliyə və yaxşı işə həqiqətən əhəmiyyət verən iki müstəqil tərtibatçı tərəfindən yaradılır — yol xəritəsi reklamçılar və ya investorlar tərəfindən müəyyən edilən bir şirkət deyil.
 
-Gözəl bir ana səhifə və ya yeni səkmə axtarırsınızsa, Bonjourr sizin üçün yaradılmışdır.
+Gözəl bir ana səhifə və ya yeni səkmə axtarırsınızsa, Tabify sizin üçün yaradılmışdır.

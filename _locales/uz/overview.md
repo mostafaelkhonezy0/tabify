@@ -1,4 +1,4 @@
-Bonjourr — Momentum va Tabliss kabi kengaytmalarga zamonaviy muqobil bo'lib, iOS'dan ilhomlanган dizaynni kuchli sozlash vositalari bilan birlashtiradi va chindan ham ochishdan zavq oladigan tinch hamda funksional yangi yorliq yaratadi.
+Tabify — Momentum va Tabliss kabi kengaytmalarga zamonaviy muqobil bo'lib, iOS'dan ilhomlanган dizaynni kuchli sozlash vositalari bilan birlashtiradi va chindan ham ochishdan zavq oladigan tinch hamda funksional yangi yorliq yaratadi.
 
 🏆 2023-yilda Google Chrome'ning sevimlilariga kiritildi
 
@@ -24,9 +24,9 @@ Bonjourr — Momentum va Tabliss kabi kengaytmalarga zamonaviy muqobil bo'lib, i
 - 43 tilda mavjud
 
 🔒 Maxfiylik birinchi o'rinda
-Bonjourr hech qanday ma'lumot to'plamaydi, hisob talab qilmaydi va faqat zarur ruxsatlarni so'raydi. Orqa fonlar odamlar tomonidan yaratiladi va generativ sun'iy intellektdan foydalanmaydi. To'liq ochiq manba va shaffof.
+Tabify hech qanday ma'lumot to'plamaydi, hisob talab qilmaydi va faqat zarur ruxsatlarni so'raydi. Orqa fonlar odamlar tomonidan yaratiladi va generativ sun'iy intellektdan foydalanmaydi. To'liq ochiq manba va shaffof.
 
 👨‍💻 Mustaqil ishlab chiqilgan
-Bonjourr dizayn, maxfiylik va sifatli ishga chindan ham ahamiyat beradigan ikki mustaqil ishlab chiquvchi tomonidan yaratiladi — yo'l xaritasi reklam beruvchilar yoki investorlar tomonidan belgilanadigan kompaniya emas.
+Tabify dizayn, maxfiylik va sifatli ishga chindan ham ahamiyat beradigan ikki mustaqil ishlab chiquvchi tomonidan yaratiladi — yo'l xaritasi reklam beruvchilar yoki investorlar tomonidan belgilanadigan kompaniya emas.
 
-Chiroyli bosh sahifa yoki yangi yorliq qidirayotgan bo'lsangiz, Bonjourr siz uchun yaratilgan.
+Chiroyli bosh sahifa yoki yangi yorliq qidirayotgan bo'lsangiz, Tabify siz uchun yaratilgan.

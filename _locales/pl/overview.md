@@ -1,4 +1,4 @@
-Bonjourr to nowoczesna alternatywa dla rozszerzeń takich jak Momentum i Tabliss — łączy design inspirowany iOS z rozbudowanymi narzędziami personalizacji, tworząc spokojną i funkcjonalną nową kartę, którą naprawdę lubisz otwierać.
+Tabify to nowoczesna alternatywa dla rozszerzeń takich jak Momentum i Tabliss — łączy design inspirowany iOS z rozbudowanymi narzędziami personalizacji, tworząc spokojną i funkcjonalną nową kartę, którą naprawdę lubisz otwierać.
 
 🏆 Wyróżniony wśród ulubionych rozszerzeń Google Chrome 2023
 
@@ -24,9 +24,9 @@ Bonjourr to nowoczesna alternatywa dla rozszerzeń takich jak Momentum i Tabliss
 - Dostępny w 43 językach
 
 🔒 Prywatność na pierwszym miejscu
-Bonjourr nie zbiera żadnych danych, nie wymaga konta i prosi tylko o niezbędne uprawnienia. Tła są tworzone przez ludzi i nie wykorzystują generatywnej AI. W pełni open source i przejrzysty.
+Tabify nie zbiera żadnych danych, nie wymaga konta i prosi tylko o niezbędne uprawnienia. Tła są tworzone przez ludzi i nie wykorzystują generatywnej AI. W pełni open source i przejrzysty.
 
 👨‍💻 Rozwijany niezależnie
-Bonjourr jest tworzony przez dwóch niezależnych deweloperów, którym naprawdę zależy na designie, prywatności i dobrze wykonanej robocie — nie firmę, której plan działania dyktują reklamodawcy lub inwestorzy.
+Tabify jest tworzony przez dwóch niezależnych deweloperów, którym naprawdę zależy na designie, prywatności i dobrze wykonanej robocie — nie firmę, której plan działania dyktują reklamodawcy lub inwestorzy.
 
-Jeśli szukasz pięknej strony startowej lub nowej karty, Bonjourr jest stworzony dla Ciebie.
+Jeśli szukasz pięknej strony startowej lub nowej karty, Tabify jest stworzony dla Ciebie.

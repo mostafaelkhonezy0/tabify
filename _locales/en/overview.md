@@ -1,4 +1,4 @@
-Bonjourr is a modern alternative to extensions like Momentum and Tabliss, blending iOS-inspired design with powerful customization tools to create a calm, functional new tab page experience you'll actually enjoy.
+Tabify is a modern alternative to extensions like Momentum and Tabliss, blending iOS-inspired design with powerful customization tools to create a calm, functional new tab page experience you'll actually enjoy.
 
 🏆 Featured in Google Chrome's Favorites of 2023
 
@@ -23,9 +23,9 @@ Bonjourr is a modern alternative to extensions like Momentum and Tabliss, blendi
 - Available in 43 languages
 
 🔒 Privacy first
-Bonjourr collects no data, requires no account or sign-in, and only requests minimal permissions. Backgrounds are made by humans and do not use generative AI. Fully open source and transparent.
+Tabify collects no data, requires no account or sign-in, and only requests minimal permissions. Backgrounds are made by humans and do not use generative AI. Fully open source and transparent.
 
 👨‍💻 Independently made
-Bonjourr is crafted by two independent developers who genuinely care about design, privacy and things well made, not by a company with a roadmap driven by ads or investors.
+Tabify is crafted by two independent developers who genuinely care about design, privacy and things well made, not by a company with a roadmap driven by ads or investors.
 
-Whether you're looking for a minimalist start page, a personalized homepage, or a productivity-focused new tab page, Bonjourr brings everything together beautifully.
+Whether you're looking for a minimalist start page, a personalized homepage, or a productivity-focused new tab page, Tabify brings everything together beautifully.

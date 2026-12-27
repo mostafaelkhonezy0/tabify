@@ -1,4 +1,4 @@
-A Bonjourr modern alternatívája az olyan kiegészítőknek, mint a Momentum és a Tabliss — iOS-ihletett dizájnt ötvöz hatékony testreszabási eszközökkel, hogy egy nyugodt, funkcionális új lapot hozzon létre, amelyet tényleg örömmel nyitsz meg.
+A Tabify modern alternatívája az olyan kiegészítőknek, mint a Momentum és a Tabliss — iOS-ihletett dizájnt ötvöz hatékony testreszabási eszközökkel, hogy egy nyugodt, funkcionális új lapot hozzon létre, amelyet tényleg örömmel nyitsz meg.
 
 🏆 Beválogatva a Google Chrome 2023-as kedvencei közé
 
@@ -24,9 +24,9 @@ A Bonjourr modern alternatívája az olyan kiegészítőknek, mint a Momentum é
 - Elérhető 43 nyelven
 
 🔒 Az adatvédelem az első
-A Bonjourr nem gyűjt adatokat, nem igényel fiókot, és csak a szükséges engedélyeket kéri. A háttérképeket emberek készítik, és nem használnak generatív mesterséges intelligenciát. Teljesen nyílt forráskódú és átlátható.
+A Tabify nem gyűjt adatokat, nem igényel fiókot, és csak a szükséges engedélyeket kéri. A háttérképeket emberek készítik, és nem használnak generatív mesterséges intelligenciát. Teljesen nyílt forráskódú és átlátható.
 
 👨‍💻 Független fejlesztés
-A Bonjourrt két független fejlesztő készíti, akiknek tényleg fontos a dizájn, az adatvédelem és a minőségi munka — nem egy olyan cég, amelynek fejlesztési irányát hirdetők vagy befektetők szabják meg.
+A Tabifyt két független fejlesztő készíti, akiknek tényleg fontos a dizájn, az adatvédelem és a minőségi munka — nem egy olyan cég, amelynek fejlesztési irányát hirdetők vagy befektetők szabják meg.
 
-Ha egy szép kezdőlapot vagy új lapot keresel, a Bonjourr neked készült.
+Ha egy szép kezdőlapot vagy új lapot keresel, a Tabify neked készült.

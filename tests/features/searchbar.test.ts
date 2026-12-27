@@ -19,8 +19,8 @@ Deno.test({
     sanitizeOps: false,
     sanitizeResources: false,
     fn: () => {
-        assertEquals(submitSearch('bonjourr', true), [
-            ['https://duckduckgo.com/?q=bonjourr', '_blank', 'noopener'],
+        assertEquals(submitSearch('tabify', true), [
+            ['https://duckduckgo.com/?q=tabify', '_blank', 'noopener'],
         ])
     },
 })
@@ -30,8 +30,8 @@ Deno.test({
     sanitizeOps: false,
     sanitizeResources: false,
     fn: () => {
-        assertEquals(submitSearch('bonjourr', false), [
-            ['https://duckduckgo.com/?q=bonjourr', '_self'],
+        assertEquals(submitSearch('tabify', false), [
+            ['https://duckduckgo.com/?q=tabify', '_self'],
         ])
     },
 })

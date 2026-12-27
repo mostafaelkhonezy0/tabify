@@ -54,7 +54,7 @@ Some strings contain placeholders that are replaced at runtime. They must appear
 Leave the following unchanged — they are proper nouns, brand names, or code values that must not be translated:
 
 - Search engine names: `google`, `duckduckgo`, `startpage`, `qwant`, `yahoo`, `bing`
-- Brand/product names: `Pomodoro`, `Braun`, `Apple Watch`, `Swiss railway`, `Bonjourr Daylight`
+- Brand/product names: `Pomodoro`, `Braun`, `Apple Watch`, `Swiss railway`, `Tabify Daylight`
 - Technical identifiers: `URL`, `CSS snippets.`, `Tic-tac-toe`, `Aztec`, `Isometric`
 - The MSN weather URL key
 - The `Author, Your quote.` placeholder example

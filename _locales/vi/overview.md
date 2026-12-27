@@ -1,4 +1,4 @@
-Bonjourr là lựa chọn hiện đại thay thế cho các tiện ích như Momentum và Tabliss — kết hợp thiết kế lấy cảm hứng từ iOS với các công cụ tùy chỉnh mạnh mẽ để tạo ra một trang tab mới yên tĩnh và tiện dụng mà bạn thực sự thích mở ra.
+Tabify là lựa chọn hiện đại thay thế cho các tiện ích như Momentum và Tabliss — kết hợp thiết kế lấy cảm hứng từ iOS với các công cụ tùy chỉnh mạnh mẽ để tạo ra một trang tab mới yên tĩnh và tiện dụng mà bạn thực sự thích mở ra.
 
 🏆 Được chọn vào danh sách yêu thích của Google Chrome năm 2023
 
@@ -24,9 +24,9 @@ Bonjourr là lựa chọn hiện đại thay thế cho các tiện ích như Mom
 - Có sẵn bằng 43 ngôn ngữ
 
 🔒 Quyền riêng tư là trên hết
-Bonjourr không thu thập dữ liệu, không yêu cầu tài khoản và chỉ xin các quyền cần thiết. Hình nền được tạo bởi con người và không sử dụng AI tạo sinh. Hoàn toàn mã nguồn mở và minh bạch.
+Tabify không thu thập dữ liệu, không yêu cầu tài khoản và chỉ xin các quyền cần thiết. Hình nền được tạo bởi con người và không sử dụng AI tạo sinh. Hoàn toàn mã nguồn mở và minh bạch.
 
 👨‍💻 Phát triển độc lập
-Bonjourr được tạo ra bởi hai nhà phát triển độc lập thực sự quan tâm đến thiết kế, quyền riêng tư và công việc được làm tốt — không phải một công ty có lộ trình bị chi phối bởi nhà quảng cáo hay nhà đầu tư.
+Tabify được tạo ra bởi hai nhà phát triển độc lập thực sự quan tâm đến thiết kế, quyền riêng tư và công việc được làm tốt — không phải một công ty có lộ trình bị chi phối bởi nhà quảng cáo hay nhà đầu tư.
 
-Nếu bạn đang tìm kiếm một trang chủ hoặc tab mới đẹp mắt, Bonjourr được tạo ra dành cho bạn.
+Nếu bạn đang tìm kiếm một trang chủ hoặc tab mới đẹp mắt, Tabify được tạo ra dành cho bạn.

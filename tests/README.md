@@ -1,6 +1,6 @@
-# 🧑‍✈️ Bonjourr checklist
+# 🧑‍✈️ Tabify checklist
 
-A list of every behavior possible on Bonjourr, to check if everything is working before an update. Automated testing
+A list of every behavior possible on Tabify, to check if everything is working before an update. Automated testing
 takes too long to implement, but we can at least do it manually !
 
 ## General

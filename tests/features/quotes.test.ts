@@ -63,7 +63,7 @@ testQuotes('Enabled quotes fetch and render on startup', async (sync, local, req
 
     await quotes({ sync, local })
 
-    assertEquals(requests, ['https://services.bonjourr.fr/quotes/classic/en'])
+    assertEquals(requests, ['https://services.tabify.fr/quotes/classic/en'])
     assertEquals(quote.textContent, 'First quote')
     assertEquals(author.textContent, 'First author')
     assertEquals(container.classList.contains('hidden'), false)

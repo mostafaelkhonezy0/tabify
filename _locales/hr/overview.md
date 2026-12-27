@@ -1,4 +1,4 @@
-Bonjourr je moderna alternativa dodacima poput Momentuma i Tablissa — spaja dizajn inspiriran iOS-om s moćnim alatima za prilagodbu kako bi stvorio mirnu i funkcionalnu novu karticu koju ćeš zaista rado otvarati.
+Tabify je moderna alternativa dodacima poput Momentuma i Tablissa — spaja dizajn inspiriran iOS-om s moćnim alatima za prilagodbu kako bi stvorio mirnu i funkcionalnu novu karticu koju ćeš zaista rado otvarati.
 
 🏆 Uvršten među omiljene dodatke Google Chromea 2023.
 
@@ -24,9 +24,9 @@ Bonjourr je moderna alternativa dodacima poput Momentuma i Tablissa — spaja di
 - Dostupan na 43 jezika
 
 🔒 Privatnost na prvom mjestu
-Bonjourr ne prikuplja nikakve podatke, ne zahtijeva račun i traži samo nužne dozvole. Pozadine izrađuju ljudi i ne koriste generativnu AI. Potpuno otvorenog koda i transparentan.
+Tabify ne prikuplja nikakve podatke, ne zahtijeva račun i traži samo nužne dozvole. Pozadine izrađuju ljudi i ne koriste generativnu AI. Potpuno otvorenog koda i transparentan.
 
 👨‍💻 Neovisno razvijen
-Bonjourr stvaraju dva neovisna programera kojima su dizajn, privatnost i dobro obavljen posao iskreno važni — ne tvrtka čiji je plan rada određen oglašivačima ili investitorima.
+Tabify stvaraju dva neovisna programera kojima su dizajn, privatnost i dobro obavljen posao iskreno važni — ne tvrtka čiji je plan rada određen oglašivačima ili investitorima.
 
-Ako tražiš lijepu početnu stranicu ili novu karticu, Bonjourr je napravljen za tebe.
+Ako tražiš lijepu početnu stranicu ili novu karticu, Tabify je napravljen za tebe.

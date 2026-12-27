@@ -513,11 +513,23 @@ function initOptionsEvents(): void {
     paramId('f_addlink').addEventListener('submit', function (this, event: SubmitEvent): void {
         event.preventDefault()
 
+        const rawTitle = paramId('i_addlink-title').value.trim()
+        const rawUrl = paramId('i_addlink-url').value.trim()
+
+        if (!rawTitle && !rawUrl) {
+            return
+        }
+
+        // Tabify: either field alone is enough. A URL alone takes its domain as
+        // the title, a title alone is used as the URL too.
+        const url = rawUrl || rawTitle
+        const title = rawTitle || linkTitleFromUrl(url)
+
         quickLinks(undefined, {
             addLinks: [
                 {
-                    title: paramId('i_addlink-title').value,
-                    url: paramId('i_addlink-url').value,
+                    title,
+                    url,
                 },
             ],
         })
@@ -1743,4 +1755,13 @@ function savePrayer(partial: Partial<Sync['prayer']>): void {
         eventDebounce({ prayer })
         prayerSettings(prayer)
     })
+}
+
+function linkTitleFromUrl(url: string): string {
+    try {
+        const { hostname } = new URL(url.includes('://') ? url : `https://${url}`)
+        return hostname.replace(/^www\./, '')
+    } catch (_) {
+        return url
+    }
 }

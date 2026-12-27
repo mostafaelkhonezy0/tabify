@@ -1,6 +1,6 @@
-# Bonjourr Development Guide
+# Tabify Development Guide
 
-Bonjourr is a minimalist and customizable "new tab" browser extension.
+Tabify is a minimalist and customizable "new tab" browser extension.
 
 1. Use **Deno** as its runtime and task runner. Never use `npm` or others. If **Deno** fails at something, stop and ask for help.
 2. Do not try to add dependencies, find a native solution.

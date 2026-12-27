@@ -1,4 +1,4 @@
-Bonjourr är ett modernt alternativ till tillägg som Momentum och Tabliss — det förenar iOS-inspirerad design med kraftfulla anpassningsverktyg för att skapa en lugn och funktionell ny flik som du faktiskt njuter av att öppna.
+Tabify är ett modernt alternativ till tillägg som Momentum och Tabliss — det förenar iOS-inspirerad design med kraftfulla anpassningsverktyg för att skapa en lugn och funktionell ny flik som du faktiskt njuter av att öppna.
 
 🏆 Utvald bland Google Chromes favoriter 2023
 
@@ -24,9 +24,9 @@ Bonjourr är ett modernt alternativ till tillägg som Momentum och Tabliss — d
 - Tillgänglig på 43 språk
 
 🔒 Integritet först
-Bonjourr samlar inte in några uppgifter, kräver inget konto och ber bara om nödvändiga behörigheter. Bakgrunder är skapade av människor och använder inte generativ AI. Helt öppen källkod och transparent.
+Tabify samlar inte in några uppgifter, kräver inget konto och ber bara om nödvändiga behörigheter. Bakgrunder är skapade av människor och använder inte generativ AI. Helt öppen källkod och transparent.
 
 👨‍💻 Oberoende utvecklat
-Bonjourr är skapat av två oberoende utvecklare som genuint bryr sig om design, integritet och välgjort arbete — inte ett företag vars roadmap styrs av annonsörer eller investerare.
+Tabify är skapat av två oberoende utvecklare som genuint bryr sig om design, integritet och välgjort arbete — inte ett företag vars roadmap styrs av annonsörer eller investerare.
 
-Letar du efter en vacker startsida eller ny flik är Bonjourr gjort för dig.
+Letar du efter en vacker startsida eller ny flik är Tabify gjort för dig.

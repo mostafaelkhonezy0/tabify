@@ -12,8 +12,8 @@
         "format": "deno fmt",
         "app": "docker compose -f docker/compose.yaml up",
         "archive": "deno task archive:build && deno task archive:run",
-        "archive:run": "docker run --rm -v ./release:/release bonjourr-archive",
-        "archive:build": "docker build -f docker/archive/Dockerfile -t bonjourr-archive ."
+        "archive:run": "docker run --rm -v ./release:/release tabify-archive",
+        "archive:build": "docker build -f docker/archive/Dockerfile -t tabify-archive ."
     },
     "imports": {
         "@happy-dom/global-registrator": "npm:@happy-dom/global-registrator@21.0.4",
