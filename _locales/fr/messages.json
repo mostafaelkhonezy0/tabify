@@ -1,0 +1,10 @@
+{
+    "extensionName": {
+        "message": "Tabify",
+        "description": "extension name"
+    },
+    "extensionDesc": {
+        "message": "Un nouvel onglet beau et personnalisable inspiré d'iOS, conçu pour une expérience de navigation calme et sereine.",
+        "description": "extension description"
+    }
+}

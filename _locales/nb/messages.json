@@ -1,0 +1,10 @@
+{
+    "extensionName": {
+        "message": "Tabify",
+        "description": "extension name"
+    },
+    "extensionDesc": {
+        "message": "En vakker og tilpassbar ny fane inspirert av iOS, laget for en rolig og fokusert nettleseropplevelse.",
+        "description": "extension description"
+    }
+}

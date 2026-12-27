@@ -1,0 +1,10 @@
+{
+    "extensionName": {
+        "message": "Tabify",
+        "description": "extension name"
+    },
+    "extensionDesc": {
+        "message": "صفحة تبويب جديدة بالعربي: ساعة، تاريخ ميلادي وهجري، مواقيت الصلاة، وروابط سريعة بفولدرات.",
+        "description": "extension description"
+    }
+}

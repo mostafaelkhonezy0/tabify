@@ -1,0 +1,10 @@
+{
+    "extensionName": {
+        "message": "Tabify",
+        "description": "extension name"
+    },
+    "extensionDesc": {
+        "message": "A new tab page built for Arabic: clock, Gregorian and Hijri dates, prayer times, and quick links in folders.",
+        "description": "extension description"
+    }
+}

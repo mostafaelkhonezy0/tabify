@@ -1,0 +1,351 @@
+/* ============================================================================
+   Tabify base layer
+   ----------------------------------------------------------------------------
+   Only what the user asked for by name: the Arabic font, and no shadows.
+   Layout, palette and component shapes stay exactly as upstream Bonjourr
+   defines them. Identity directions live in src/styles/identities/.
+   ========================================================================== */
+
+/* Thmanyah Sans: one family, five weights, bundled locally. */
+
+@font-face {
+    font-family: 'thmanyah sans';
+    font-style: normal;
+    font-weight: 300;
+    font-display: swap;
+    src: url('../assets/fonts/thmanyah-sans-300.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'thmanyah sans';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('../assets/fonts/thmanyah-sans-400.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'thmanyah sans';
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url('../assets/fonts/thmanyah-sans-500.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'thmanyah sans';
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url('../assets/fonts/thmanyah-sans-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-family: 'thmanyah sans';
+    font-style: normal;
+    font-weight: 900;
+    font-display: swap;
+    src: url('../assets/fonts/thmanyah-sans-900.woff2') format('woff2');
+}
+
+:root {
+    --font-family: 'thmanyah sans', 'Segoe UI', system-ui, sans-serif;
+    --monospace-font-family: 'thmanyah sans', monospace;
+}
+
+body,
+#interface,
+.digital,
+.clock-date,
+#greetings {
+    font-family: var(--font-family);
+}
+
+/* Prayer line: one row under the date, inherits the surrounding colour. */
+
+/* Same secondary-line treatment as the date: same family, same colour,
+   same rhythm, one step up in weight so it reads at a glance. */
+
+#prayer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 0.45em;
+    font-size: 1.25em;
+    font-family: var(--font-family);
+    color: inherit;
+}
+
+#prayer.hidden {
+    display: none;
+}
+
+.prayer-toggle {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.45em;
+    padding: 0;
+    border: 0;
+    background: none;
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+.prayer-toggle:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 0.3em;
+}
+
+.prayer-next {
+    font-weight: 700;
+}
+
+.prayer-count {
+    font-weight: 500;
+    opacity: 0.85;
+    white-space: nowrap;
+}
+
+.prayer-chevron {
+    width: 0.62em;
+    height: 0.62em;
+    align-self: center;
+    opacity: 0.6;
+    transform: rotate(0deg);
+    transition: transform 0.22s ease, opacity 0.22s ease;
+}
+
+#prayer.open .prayer-chevron {
+    transform: rotate(180deg);
+    opacity: 0.85;
+}
+
+.prayer-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.8em;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height 0.24s ease, opacity 0.18s ease, margin-top 0.24s ease;
+}
+
+#prayer.open .prayer-list {
+    max-height: 3.4em;
+    margin-top: 0.35em;
+    opacity: 1;
+}
+
+.prayer-item {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.32em;
+    font-weight: 400;
+    opacity: 0.7;
+    white-space: nowrap;
+}
+
+.prayer-item.next {
+    font-weight: 700;
+    opacity: 1;
+}
+
+.prayer-time {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Prayer options follow the prayer switch */
+
+.param:has(#i_prayer_on:checked) #prayer_options {
+    display: block;
+    max-height: 100vh;
+    visibility: visible;
+}
+
+.param:has(#i_prayer_on:not(:checked)) #prayer_options {
+    display: none;
+}
+
+/* While the settings panel is open, the gear sits on top of its last rows.
+   Hide it until the panel closes; clicking the page or Esc still closes it. */
+
+#show-settings.shown {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Group switcher sits above the links, in Bonjourr's own tab style.
+   It takes the width of the link row below it, so the two sit on one axis and
+   both ends close together. The width comes from the links script, which
+   measures the row; the tabs stay centered inside it and keep their look. */
+
+#linkblocks {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#link-mini {
+    order: -1;
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    padding-right: 0;
+    margin-bottom: 1.2em;
+}
+
+#link-mini > div {
+    width: var(--mini-width, auto);
+    min-width: max-content;
+    justify-content: center;
+    column-gap: 0.5em;
+    row-gap: 0.4em;
+}
+
+#link-mini .link-title {
+    padding-inline: 0.4em;
+}
+
+/* Thmanyah Sans ships a real swsh table (336 substitutions) that swaps the
+   Arabic letters beh/teh/theh/seen/sheen/sad/dad/feh/qaf/kaf/meem and the
+   yeh-hamza for the sent-letter forms the font is known for. Enabled across the
+   whole interface, panel included, so the type reads the way the font was drawn. */
+
+html {
+    font-feature-settings: 'swsh' 1;
+}
+
+/* Tabify: the settings dropdowns open in our own surface instead of the browser's
+   native popup (system blue highlight, grey border, system shadow). The selected
+   row is carried by weight and brightness; the only fill is the panel's surface. */
+
+.tfy-list {
+    --tfy-row-hover: rgb(0 0 0 / 0.05);
+    position: fixed;
+    z-index: 2147483000;
+    box-sizing: border-box;
+    padding: 6px;
+    border: none;
+    border-radius: 12px;
+    /* same fill as the closed field while its list is open (see
+       aside select[data-tfy-open='true']), so the list reads as a continuation */
+    background-color: var(--color-focused);
+    overflow: hidden;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--color-text);
+}
+
+[data-theme='dark'] .tfy-list {
+    --tfy-row-hover: rgb(255 255 255 / 0.07);
+}
+
+/* No scrollbar inside the list: each edge fades out while there is more content in
+   that direction, under a small chevron. The fade length is set per side from JS. */
+.tfy-scroll {
+    --fade-top: 0px;
+    --fade-bottom: 0px;
+    height: 100%;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(
+        to bottom,
+        transparent 0,
+        #000 var(--fade-top),
+        #000 calc(100% - var(--fade-bottom)),
+        transparent 100%
+    );
+    mask-image: linear-gradient(
+        to bottom,
+        transparent 0,
+        #000 var(--fade-top),
+        #000 calc(100% - var(--fade-bottom)),
+        transparent 100%
+    );
+}
+
+.tfy-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.tfy-arrow {
+    position: absolute;
+    inset-inline: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 14px;
+    color: var(--color-light-text);
+    opacity: 0.75;
+    cursor: pointer;
+}
+
+.tfy-arrow[hidden] {
+    display: none;
+}
+
+.tfy-arrow-up {
+    top: 0;
+}
+
+.tfy-arrow-down {
+    bottom: 0;
+}
+
+.tfy-arrow svg {
+    display: block;
+}
+
+.tfy-arrow-up svg {
+    transform: rotate(180deg);
+}
+
+.tfy-list ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tfy-list li {
+    display: block;
+    box-sizing: border-box;
+    height: 30px;
+    padding-inline: 11px;
+    border-radius: 8px;
+    font-weight: 400;
+    line-height: 30px;
+    text-align: start;
+    opacity: 0.72;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    cursor: pointer;
+}
+
+.tfy-list li[data-hi='true'] {
+    opacity: 1;
+    background-color: var(--tfy-row-hover);
+}
+
+.tfy-list li[aria-selected='true'] {
+    font-weight: 700;
+    opacity: 1;
+}
+
+.tfy-list li[data-disabled='true'] {
+    opacity: 0.3;
+    cursor: default;
+}
+
+aside select[data-tfy-open='true'] {
+    background-color: var(--color-focused);
+}
+
+aside select:focus-visible:not([data-tfy-open='true']) {
+    outline: 2px solid var(--color-light-text);
+    outline-offset: 2px;
+}

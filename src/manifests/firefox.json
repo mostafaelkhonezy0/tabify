@@ -1,0 +1,46 @@
+{
+    "manifest_version": 3,
+    "name": "Tabify",
+    "short_name": "Tabify",
+    "version": "1.0.0",
+    "description": "__MSG_extensionDesc__",
+    "author": "Tabify, based on Bonjourr by Victor Azevedo and Tahoe Beetschen",
+    "homepage_url": "https://tabify.pages.dev/",
+    "default_locale": "en",
+    "icons": {
+        "16": "src/assets/favicons/tabify-16.png",
+        "48": "src/assets/favicons/tabify-48.png",
+        "128": "src/assets/favicons/tabify-128.png"
+    },
+    "chrome_settings_overrides": {
+        "homepage": "index.html"
+    },
+    "chrome_url_overrides": {
+        "newtab": "index.html"
+    },
+    "action": {
+        "default_icon": {
+            "128": "src/assets/favicons/tabify-128.png"
+        },
+        "default_title": "__MSG_extensionName__"
+    },
+    "background": {
+        "scripts": [
+            "src/scripts/service-worker.js"
+        ]
+    },
+    "permissions": [
+        "storage"
+    ],
+    "optional_permissions": [
+        "bookmarks",
+        "topSites",
+        "search"
+    ],
+    "browser_specific_settings": {
+        "gecko": {
+            "id": "{7c2f1a64-9d3b-4c07-9a51-5b7e2d90}",
+            "strict_min_version": "109.0"
+        }
+    }
+}
