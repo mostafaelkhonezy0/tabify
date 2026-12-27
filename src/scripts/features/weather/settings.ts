@@ -212,7 +212,7 @@ async function fillLocationSuggestions(): Promise<void> {
         return
     }
 
-    const url = new URL('https://weather.bonjourr.fr/')
+    const url = new URL('https://tabify-api.elkhonizy6.workers.dev/weather/')
     url.searchParams.set('provider', 'accuweather')
     url.searchParams.set('data', 'simple')
     url.searchParams.set('geo', 'true')

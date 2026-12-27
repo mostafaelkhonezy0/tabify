@@ -115,7 +115,7 @@ async function syncGet(key?: string | string[]): Promise<Sync> {
         }
 
         default: {
-            return verifyDataAsSync(parse<Sync>(localStorage.bonjourr) ?? {})
+            return verifyDataAsSync(parse<Sync>(localStorage.tabify) ?? {})
         }
     }
 }
@@ -145,13 +145,13 @@ async function syncSet(keyval: Record<string, unknown>, fn = () => {}): Promise<
                 return
             }
 
-            const data = verifyDataAsSync(parse<Sync>(localStorage.bonjourr) ?? {})
+            const data = verifyDataAsSync(parse<Sync>(localStorage.tabify) ?? {})
 
             for (const [k, v] of Object.entries(keyval)) {
                 data[k] = v
             }
 
-            localStorage.bonjourr = JSON.stringify(data ?? {})
+            localStorage.tabify = JSON.stringify(data ?? {})
             globalThis.dispatchEvent(new Event('storage'))
             return
         }
@@ -201,7 +201,7 @@ async function syncClear(): Promise<void> {
         }
 
         case 'localstorage': {
-            localStorage.removeItem('bonjourr')
+            localStorage.removeItem('tabify')
             return
         }
 
@@ -393,7 +393,7 @@ async function clearall(): Promise<void> {
     sessionStorage.clear()
 
     Object.keys(localStorage).forEach((key) => {
-        if (key.startsWith('bonjourr-archive-') === false) {
+        if (key.startsWith('tabify-archive-') === false) {
             localStorage.removeItem(key)
         }
     })

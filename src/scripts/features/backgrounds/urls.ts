@@ -259,7 +259,7 @@ async function getUrlInfos(item: string): Promise<UrlInfos> {
 
         try {
             infos.needsProxy = true
-            resp = await fetch(`https://services.bonjourr.fr/backgrounds/proxy/${url}`)
+            resp = await fetch(`https://tabify-api.elkhonizy6.workers.dev/backgrounds/proxy/${url}`)
             type = resp.headers.get('content-type') ?? ''
 
             if (isMedia()) {

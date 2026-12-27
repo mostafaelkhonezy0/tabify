@@ -456,7 +456,7 @@ async function downloadImage(): Promise<void> {
     dombutton?.classList.replace('idle', 'loading')
 
     try {
-        const baseUrl = 'https://services.bonjourr.fr/unsplash'
+        const baseUrl = 'https://tabify-api.elkhonizy6.workers.dev/unsplash'
         const downloadUrl = new URL(domsave.dataset.downloadUrl ?? '')
         const apiDownloadUrl = baseUrl + downloadUrl.pathname + downloadUrl.search
         const downloadResponse = await fetch(apiDownloadUrl)

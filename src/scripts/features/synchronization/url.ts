@@ -14,7 +14,7 @@ export async function receiveFromURL(url = ''): Promise<Sync> {
         resp = await fetch(url)
     } catch (_) {
         try {
-            resp = await fetch('https://services.bonjourr.fr/proxy', {
+            resp = await fetch('https://tabify-api.elkhonizy6.workers.dev/proxy', {
                 method: 'POST',
                 body: url,
             })

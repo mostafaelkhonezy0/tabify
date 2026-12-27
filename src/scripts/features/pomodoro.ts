@@ -39,7 +39,7 @@ const radioButtons = document.querySelectorAll('#pmdr_modes input[type="radio"]'
 const focusButton = document.getElementById('pmdr-focus') as HTMLInputElement
 
 // to communicate with other tabs
-const broadcast = new BroadcastChannel('bonjourr_pomodoro') as BroadcastChannel
+const broadcast = new BroadcastChannel('tabify_pomodoro') as BroadcastChannel
 
 let countdown: ReturnType<typeof setTimeout>
 let timeModeTimeout: ReturnType<typeof setTimeout>

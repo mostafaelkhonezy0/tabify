@@ -4,7 +4,7 @@ const IMAGES: Provider[] = [
         options: [
             {
                 name: 'Bonjourr Daylight',
-                value: 'bonjourr-images-daylight',
+                value: 'tabify-images-daylight',
             },
         ],
     },
@@ -47,7 +47,7 @@ const VIDEOS: Provider[] = [
         options: [
             {
                 name: 'Bonjourr Daylight',
-                value: 'bonjourr-videos-daylight',
+                value: 'tabify-videos-daylight',
             },
         ],
     },

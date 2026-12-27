@@ -99,9 +99,9 @@ export const subsets = {
     ko: 'korean',
 }
 
-// languages bonjourr.fr is translated in
+// languages Tabify is translated in
 export const siteLangs: Record<string, string> = {
-    // bonjourrLanguage: siteLanguage
+    // tabifyLanguage: siteLanguage
     fr: 'fr',
     ru: 'ru',
 

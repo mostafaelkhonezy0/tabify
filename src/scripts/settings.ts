@@ -1536,7 +1536,7 @@ async function saveImportFile(): Promise<void> {
 
     a.setAttribute('href', href)
     a.setAttribute('tabindex', '-1')
-    a.setAttribute('download', `bonjourr-${data?.about?.version} ${yyyymmdd} ${hhmmss}.json`)
+    a.setAttribute('download', `tabify-${data?.about?.version} ${yyyymmdd} ${hhmmss}.json`)
     a.click()
 }
 

@@ -193,16 +193,14 @@ const ANNOUNCEMENT_TRNS = {
     },
 }
 
-const REVIEW_TEXT = 'Love using Bonjourr? Consider giving us a review or donating, that would help a lot! 😇'
+const REVIEW_TEXT = 'Tabify مجاني ومفتوح المصدر — لو عاجبك، شاركه مع حد تحبه.'
 const REVIEW_URLS = {
-    chrome:
-        'https://chrome.google.com/webstore/detail/bonjourr-%C2%B7-minimalist-lig/dlnejlppicbjfcfcedcflplfjajinajd/reviews',
-    opera:
-        'https://chrome.google.com/webstore/detail/bonjourr-%C2%B7-minimalist-lig/dlnejlppicbjfcfcedcflplfjajinajd/reviews',
-    firefox: 'https://addons.mozilla.org/en-US/firefox/addon/bonjourr-startpage/',
-    safari: 'https://apps.apple.com/fr/app/bonjourr-startpage/id1615431236',
-    edge: 'https://microsoftedge.microsoft.com/addons/detail/bonjourr/dehmmlejmefjphdeoagelkpaoolicmid',
-    other: 'https://bonjourr.fr/help#%EF%B8%8F-reviews',
+    chrome: 'https://tabify.pages.dev/',
+    opera: 'https://tabify.pages.dev/',
+    firefox: 'https://tabify.pages.dev/',
+    safari: 'https://tabify.pages.dev/',
+    edge: 'https://tabify.pages.dev/',
+    other: 'https://tabify.pages.dev/',
 }
 
 export function interfacePopup(init?: PopupInit, event?: PopupUpdate): void {
@@ -278,7 +276,7 @@ function displayPopup(type: 'review' | 'announce', showIcon = false): void {
             ),
         )
         buttons.appendChild(
-            createPopupButton('https://ko-fi.com/bonjourr', tradThis('Donate'), tradThis("Open Bonjourr's Ko-fi page")),
+            createPopupButton('https://tabify.pages.dev/', tradThis('Donate'), tradThis("Open the Tabify site")),
         )
     }
 

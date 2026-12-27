@@ -41,7 +41,7 @@ export async function requestNewWeather(data: Weather, lastWeather?: LastWeather
     }
 
     const coords = await getGeolocation(data.geolocation)
-    const url = new URL('https://weather.bonjourr.fr/')
+    const url = new URL('https://tabify-api.elkhonizy6.workers.dev/weather/')
 
     url.searchParams.set('provider', 'auto')
     url.searchParams.set('data', 'simple')

@@ -269,7 +269,7 @@ export async function backgroundUpdate(update: BackgroundUpdate): Promise<void> 
         handleBackgroundOptions(data.backgrounds)
 
         const isNotEmpty = local.backgroundCollections[update.provider]?.length > 0
-        const isDefault = update.provider.includes('bonjourr')
+        const isDefault = update.provider.includes('tabify')
 
         if (isNotEmpty || isDefault) {
             backgroundCacheControl(data.backgrounds, local)
@@ -481,7 +481,7 @@ async function fetchNewBackgrounds(backgrounds: Backgrounds): Promise<Record<str
     const collectionName = backgrounds[backgrounds.type]
     const [provider, type, category] = collectionName.split('-')
 
-    const base = 'https://services.bonjourr.fr/backgrounds'
+    const base = 'https://tabify-api.elkhonizy6.workers.dev/backgrounds'
     const path = `/${provider}/${type}/${category}`
 
     const density = globalThis.devicePixelRatio * 1.25

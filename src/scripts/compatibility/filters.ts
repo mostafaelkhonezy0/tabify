@@ -89,11 +89,11 @@ export function newLinkIcons(data: Import): Import {
 
         if (link.icon && typeof link.icon === 'string') {
             const icon = link.icon as string
-            const faviconWasAutomatic = icon.startsWith('https://services.bonjourr.fr') || isNumber(icon)
+            const faviconWasAutomatic = icon.startsWith('https://tabify-api.elkhonizy6.workers.dev') || isNumber(icon)
 
             // only used if automatic. When link icons had been refreshed, they stored the unix timestamp from when they were refreshed, so takes care of it
             const autoValue = faviconWasAutomatic && isNumber(icon)
-                ? `https://services.bonjourr.fr/favicon/blob/${link.url}?r=${icon}`
+                ? `https://tabify-api.elkhonizy6.workers.dev/favicon/blob/${link.url}?r=${icon}`
                 : undefined
 
             link.icon = {

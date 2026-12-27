@@ -15,13 +15,13 @@ declare const BUILD_VERSION: string
 // comes from the VERSION file at build time (tasks/build.ts)
 export const TABIFY_VERSION = typeof BUILD_VERSION === 'string' ? BUILD_VERSION : '1.1.0'
 
-export const API_DOMAIN = 'https://services.bonjourr.fr'
+export const API_DOMAIN = 'https://tabify-api.elkhonizy6.workers.dev'
 
 export const ENVIRONNEMENT: 'PROD' | 'DEV' | 'TEST' = globalThis.ENV ?? 'TEST'
 
 export const TAB_ID = Date.now().toString(36) + Math.random().toString(36).slice(2)
 
-export const tabsBc = new BroadcastChannel('bonjourr_tabs')
+export const tabsBc = new BroadcastChannel('tabify_tabs')
 
 export const SYSTEM_OS = iosUA.includes(navigator.platform) ||
         (navigator.userAgent?.includes('Mac') && 'ontouchend' in document)
@@ -139,8 +139,8 @@ export const SYNC_DEFAULT: Sync = {
         frequency: 'hour',
         color: '#0a0a0a',
         urls: '',
-        images: 'bonjourr-images-daylight',
-        videos: 'bonjourr-videos-daylight',
+        images: 'tabify-images-daylight',
+        videos: 'tabify-videos-daylight',
         mute: true,
         queries: {},
         texture: {

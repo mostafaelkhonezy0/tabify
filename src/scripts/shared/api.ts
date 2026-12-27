@@ -1,6 +1,6 @@
 export async function apiWebSocket(path: string): Promise<WebSocket | undefined> {
     try {
-        const socket = new WebSocket(`wss://services.bonjourr.fr/${path}`)
+        const socket = new WebSocket(`wss://tabify-api.elkhonizy6.workers.dev/${path}`)
         const isOpened = await new Promise((resolve) => {
             socket.onopen = () => resolve(true)
             socket.onerror = () => resolve(false)
@@ -17,7 +17,7 @@ export async function apiWebSocket(path: string): Promise<WebSocket | undefined>
 
 export async function weatherFetch(query: string): Promise<Response | undefined> {
     try {
-        return await fetch(`https://weather.bonjourr.fr${query}`)
+        return await fetch(`https://tabify-api.elkhonizy6.workers.dev/weather${query}`)
     } catch (_error) {
         // ...
     }
@@ -25,7 +25,7 @@ export async function weatherFetch(query: string): Promise<Response | undefined>
 
 export async function apiFetch(path: string): Promise<Response | undefined> {
     try {
-        return await fetch(`https://services.bonjourr.fr${path}`)
+        return await fetch(`https://tabify-api.elkhonizy6.workers.dev${path}`)
     } catch (_error) {
         // ...
     }

@@ -207,7 +207,7 @@ export async function loadModalData(): Promise<void> {
     const once = document.querySelector('#supporters-once ul')
 
     try {
-        const url = `https://kofi.bonjourr.fr/list?date=${yearToGet}-${monthToGet}`
+        const url = `https://tabify.pages.dev/list?date=${yearToGet}-${monthToGet}`
         const supporters: SupportersApi[] = await (await fetch(url))?.json()
 
         if (supporters.length > 0) {
