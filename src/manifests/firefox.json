@@ -4,7 +4,7 @@
     "short_name": "Tabify",
     "version": "1.0.0",
     "description": "__MSG_extensionDesc__",
-    "author": "Tabify, based on Bonjourr by Victor Azevedo and Tahoe Beetschen",
+    "author": "Mostafa Elkhonizy",
     "homepage_url": "https://tabify.pages.dev/",
     "default_locale": "en",
     "icons": {

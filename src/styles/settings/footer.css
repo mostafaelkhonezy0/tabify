@@ -38,7 +38,7 @@
     color: color-mix(in srgb, rgb(var(--accent-color)), white 20%);
 }
 
-#settings-footer #bonjourr-version {
+#settings-footer #tabify-version {
     text-align: center;
     font-size: 0.9em;
 }
